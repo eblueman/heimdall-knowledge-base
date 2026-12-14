@@ -6,9 +6,9 @@ The application source code is maintained separately in `eblueman/heimdall`.
 ## Repositories
 
 - **Application source:** `https://github.com/eblueman/heimdall` (reference/source repository; inspect its current ownership and permissions before migration).
-- **Knowledge base:** `https://github.com/eblueman/heimdall-knowledge-base` (target name; create as a public repository).
+- **Knowledge base:** `https://github.com/eblueman/heimdall-knowledge-base` (created and verified as a public repository).
 
-These target repositories have **not yet been created**. This package is their initial documentation payload.
+Both repositories have been created and verified as public. This repository contains the initial documentation baseline; its technical observations remain preliminary until revalidated against pinned source commits.
 
 ## Product at a glance
 
