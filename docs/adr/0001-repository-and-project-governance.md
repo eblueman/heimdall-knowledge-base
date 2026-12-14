@@ -1,6 +1,6 @@
 # ADR-0001: Separate Application Source and Knowledge Base Repositories
 
-- Status: Proposed (repository creation pending)
+- Status: Accepted
 - Date: 2026-12-14
 
 ## Context
@@ -21,5 +21,4 @@ The original `monkeyscript/heimdall` repository remains the upstream/reference s
 - Issues and PRs in the code repository own implementation work.
 - Knowledge changes are reviewed alongside affected code changes or linked by Issue/PR.
 - Feature IDs should be stable across both repositories.
-- Do not mark the repositories as created until GitHub confirms their URLs and visibility.
-- This ADR must be changed to `Accepted` only after both repositories exist and their settings are verified.
+- Both repositories were confirmed on GitHub as public under the `eblueman` account on 2026-12-14.
